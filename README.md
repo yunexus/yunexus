@@ -1,7 +1,6 @@
 ## About Me
 - 🎓 Master's student in Artificial Intelligence
 - 🔬 Current research: **Trustworthy Medical AI**
-- 🔐 Background in big data development
 - 🧠 Exploring deep learning, computer vision, machine learning, interdisciplinary AI, and AI agents
 
 ## Tech Stack
